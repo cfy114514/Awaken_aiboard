@@ -1,0 +1,16 @@
+menu "Awaken Aiboard Configuration"
+
+    config BOARD_TYPE_AWAKEN_AIBOARD
+        bool
+        default y
+        help
+            Enable support for Awaken Aiboard
+
+    config AWAKEN_AIBOARD_DISABLE_LCD
+        bool "Disable LCD display functionality"
+        default y
+        help
+            Disable all LCD display related functionality to save memory and reduce dependencies.
+            When enabled, the board will work as an audio-only device.
+
+endmenu

@@ -1,0 +1,16 @@
+menu "DOIT ESP32S3 EYE 6824 Board Configuration"
+
+    config BOARD_TYPE_DOIT_ESP32S3_EYE_6824
+        bool
+        default y
+        help
+            Enable support for DOIT ESP32S3 EYE 6824 board
+
+    config DOIT_ESP32S3_EYE_6824_DISABLE_LCD
+        bool "Disable LCD display functionality"
+        default y
+        help
+            Disable all LCD display related functionality to save memory and reduce dependencies.
+            When enabled, the board will work as an audio-only device.
+
+endmenu
