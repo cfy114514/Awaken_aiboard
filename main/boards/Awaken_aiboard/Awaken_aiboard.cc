@@ -50,10 +50,16 @@ private:
                 ESP_LOGI(TAG, "首次进入idle状态，自动唤醒智能体");
                 
                 // 延迟2秒后自动唤醒，确保系统完全稳定
+                
+                
+                // 获取智能体人格信息
                 app.Schedule([this]() {
-                    vTaskDelay(pdMS_TO_TICKS(1000));
-                    Application::GetInstance().WakeWordInvoke("你好");
+                    vTaskDelay(pdMS_TO_TICKS(1500)); // 延迟1.5秒确保唤醒完成
+                    ESP_LOGI(TAG, "执行数据查询: get_kalach_persona");
+                    Application::GetInstance().WakeWordInvoke("你好，现在请执行查询数据: get_kalach_persona，并且从现在开始扮演这个角色");
+                    // data-query__get_kalach_persona
                 });
+                
             }
         }
     }
